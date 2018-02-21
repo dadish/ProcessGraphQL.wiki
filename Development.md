@@ -7,7 +7,7 @@
 - git 2.15
 
 ## Setting up
-First of all make sure you have a running MySQL server. Create testing database `processgraphql`
+First of all, make sure you have a running MySQL server. Create testing database `processgraphql`
 and a user `processgraphql` with password `processgraphql` that has full access to the
 `processgraphql` database. Then perform the below steps in your command line terminal.
 
