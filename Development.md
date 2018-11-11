@@ -5,7 +5,7 @@
 - Node.js 9.4
 - npm 5.6
 - git 2.15
-> Note: These are requirements for testing, not for the release version of the module.
+> Note: These are requirements for development/testing, not for the release version of the module.
 ## Setting up
 First of all, make sure you have a running MySQL server. Create testing database `processgraphql`
 and a user `processgraphql` with password `processgraphql` that has full access to the
